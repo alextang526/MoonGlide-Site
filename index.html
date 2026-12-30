@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>MoonGlide for Mac</title>
+<meta name="description" content="Smooth mouse scrolling, hardware brightness controls and sleep shortcuts in a lightweight macOS menu bar app. For Apple silicon Macs running macOS 14 or later.">
+<link rel="icon" href="assets/moon.png">
+<link rel="stylesheet" href="site.css">
+<script>
+const preferred=new URLSearchParams(location.search).get('lang') || navigator.language;
+document.documentElement.lang=/^zh/i.test(preferred)?'zh-Hans':'en';
+</script>
+</head>
+<body>
+<svg style="position:absolute" width="0" height="0" aria-hidden="true"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" stroke="none" d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0"/></symbol>
+<symbol id="mouse" viewBox="0 0 28 28"><rect x="6" y="2" width="16" height="24" rx="8"/><path d="M14 8v4"/></symbol>
+<symbol id="display" viewBox="0 0 28 28"><rect x="2" y="4" width="24" height="16" rx="2"/><path d="M14 20v4m-5 0h10"/><circle cx="14" cy="12" r="3"/></symbol>
+<symbol id="sleep" viewBox="0 0 28 28"><path d="M12 3a11 11 0 1 0 13 13A10 10 0 0 1 12 3Z"/><path d="M21 2v7m-3.5-3.5h7"/></symbol>
+</defs></svg>
+<div class="night">
+<header class="wrap">
+<a href="./" class="brand"><img src="assets/moon.png" width="48" height="48" alt="">MoonGlide</a>
+<nav>
+<a href="#setup"><span lang="en">Setup</span><span lang="zh">使用指南</span></a>
+<a href="support/" class="support"><span lang="en">Support</span><span lang="zh">支持作者</span></a>
+<button id="language"><span lang="zh">English</span><span lang="en">中文</span></button>
+</nav>
+</header>
+<main class="wrap hero">
+<div class="intro">
+<a class="release" href="https://github.com/alextang526/MoonGlide-Site/releases/tag/v2.2.3"><svg><use href="#star"/></svg> MoonGlide 2.2.3 <svg><use href="#arrow"/></svg></a>
+<h1><span lang="en">One moon.<br><em>Three controls.</em></span><span lang="zh">一弯月亮，<br><em>管好三件事。</em></span></h1>
+<p lang="en">Smooth your mouse wheel, adjust external displays and put your Mac to sleep, all from the menu bar.</p>
+<p lang="zh">平滑鼠标滚动，调节外接显示器亮度，一键让 Mac 休眠。都在菜单栏里。</p>
+<div class="actions"><a class="download" href="https://github.com/alextang526/MoonGlide-Site/releases/download/v2.2.3/MoonGlide-2.2.3-macOS-arm64.dmg"><svg><use href="#down"/></svg><span lang="en">Download for Mac</span><span lang="zh">下载 Mac 版</span></a>
+<a class="zip" href="https://github.com/alextang526/MoonGlide-Site/releases/download/v2.2.3/MoonGlide-2.2.3-macOS-arm64.zip"><span lang="en">Get ZIP</span><span lang="zh">下载 ZIP</span></a></div>
+<small>Apple silicon · macOS 14+ · DMG 803 KB</small>
+</div>
+<div class="preview">
+<svg class="orbit" viewBox="0 0 700 540" aria-hidden="true"><ellipse cx="355" cy="265" rx="378" ry="183" transform="rotate(-30 355 265)" stroke="#bed5ff" opacity=".34" stroke-width="1"/><use href="#star" x="40" y="84" width="28" height="28"/><use href="#star" x="638" y="402" width="23" height="23"/><use href="#star" x="620" y="430" width="11" height="11"/><use href="#star" x="164" y="464" width="16" height="16"/></svg>
+<div class="shot"><i></i><img id="screen" width="1408" height="1048" alt="MoonGlide settings"><noscript><style>#screen,#language{display:none}</style><img src="assets/general-en.webp" alt="MoonGlide settings"></noscript></div>
+</div>
+</main>
+<svg class="hills" viewBox="0 0 1440 122" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#697fca" opacity=".3" d="M0 8Q140 26 255 74T550 89Q920 36 1100 78T1440 0V122H0Z"/>
+<path fill="#93afef" opacity=".25" d="M0 55Q210 32 425 84T846 86T1150 80Q1310 70 1440 35V122H0Z"/>
+<path fill="#faf9f5" d="M0 74C255 140 364 63 631 88S1070 129 1440 63V122H0Z"/>
+</svg>
+</div>
+<div class="wrap features">
+<article><svg><use href="#mouse"/></svg><h2 lang="en">Scroll at your pace</h2><h2 lang="zh">滚轮更跟手</h2>
+<p lang="en">Tune speed, smoothing and direction. Move to another pane and the scroll stops. Trackpad gestures stay as they are.</p>
+<p lang="zh">调速度、平滑时间和滚动方向。指针移出原来的滚动区域，余下的惯性就会停下。触控板手势保持原样。</p></article>
+<article><svg><use href="#display"/></svg><h2 lang="en">Dim the right display</h2><h2 lang="zh">指哪块屏，调哪块屏</h2>
+<p lang="en">Brightness keys follow the pointer across compatible DDC/CI displays. Volume keys support a single LG ULTRAFINE as the audio output.</p>
+<p lang="zh">亮度键跟随指针调节兼容 DDC/CI 的外接屏。使用单台 LG ULTRAFINE 作为默认音频输出时，还能调音量。</p></article>
+<article><svg><use href="#sleep"/></svg><h2 lang="en">Sleep on your terms</h2><h2 lang="zh">休眠还是只息屏</h2>
+<p lang="en">Sleep your Mac, or turn off the displays while a download continues. On battery, set a time limit for staying awake.</p>
+<p lang="zh">一键让 Mac 休眠，也可以只关屏幕，让下载继续。使用电池时，还能设置保持运行的时长。</p></article>
+</div>
+<section id="setup" class="wrap">
+<div><h2 lang="en">First steps</h2><h2 lang="zh">第一次使用</h2>
+<p lang="en">For Apple silicon Macs with macOS 14 or later. The app and DMG both have a Developer ID signature and Apple notarization.</p>
+<p lang="zh">适用于搭载 Apple 芯片且运行 macOS 14 或更高版本的 Mac。应用和 DMG 均已签名并通过苹果公证。</p>
+<a href="https://github.com/alextang526/MoonGlide-Site/releases/tag/v2.2.3"><span lang="en">Release notes &amp; checksums</span><span lang="zh">版本说明与校验值</span> ↗</a></div>
+<ol>
+<li><div lang="en"><b>Drag to Applications</b><p>Open the DMG and drag MoonGlide to Applications. If you chose ZIP, unzip it first. Launch from Applications.</p></div><div lang="zh"><b>拖入「应用程序」</b><p>双击 DMG，把 MoonGlide 拖入「应用程序」，再从那里打开。如果下载的是 ZIP，先解压。</p></div></li>
+<li><div lang="en"><b>Right-click the moon</b><p>Left-click sleeps your Mac immediately by default. In Settings → General you can switch it to display sleep or enable launch at login.</p></div><div lang="zh"><b>右键点击菜单栏里的月亮</b><p>左键默认会立即让 Mac 休眠。在「设置 → 通用」中可以改为只息屏，也可以启用登录时自动启动。</p></div></li>
+<li><div lang="en"><b>Enable mouse and media keys</b><p>Grant Accessibility access from General. Sleep and display sliders work without it. Quit Mos or MonitorControl to let MoonGlide handle the corresponding controls.</p></div><div lang="zh"><b>启用滚轮和媒体键</b><p>在「通用」中前往系统设置授予辅助功能权限。不授权也能用休眠和显示器滑块。若正在使用 Mos 或 MonitorControl，请先退出对应软件。</p></div></li>
+</ol>
+</section>
+<aside class="wrap"><img src="assets/night-shift.webp" width="92" height="92" loading="lazy" alt=""><div><h2 lang="en">Meet the night shift</h2><h2 lang="zh">认识两位夜班监工</h2>
+<p lang="en">I write the code. My cats supervise.</p><p lang="zh">我负责写代码，它俩负责盯着我。</p></div>
+<a href="support/" class="support"><span lang="en">Support the author</span><span lang="zh">支持作者</span><svg><use href="#arrow"/></svg></a></aside>
+<footer class="wrap">
+<div><b>© 2026 alextang526</b><p lang="en">Free for personal use at home and work. Business deployments and commercial use require written permission.</p><p lang="zh">个人自用和日常办公免费。企业统一部署和商业用途需书面授权。</p></div>
+<nav><a href="MoonGlide-LICENSE.txt"><span lang="en">License</span><span lang="zh">使用许可</span></a><a href="MonitorControl-LICENSE.txt"><span lang="en">Credits</span><span lang="zh">第三方许可</span></a><a href="https://github.com/alextang526/MoonGlide-Site">GitHub ↗</a></nav>
+</footer>
+<script>
+function language(zh) {
+ const lang=zh?'zh-Hans':'en';
+ document.documentElement.lang=lang;
+ document.title=zh?'MoonGlide · Mac 菜单栏工具':'MoonGlide for Mac';
+ const image=document.querySelector('#screen');
+ image.src='assets/general-'+lang+'.webp';
+ image.alt=zh?'MoonGlide 通用设置':'MoonGlide general settings';
+ document.querySelectorAll('.support').forEach(a=>a.href='support/?lang='+lang);
+}
+language(document.documentElement.lang==='zh-Hans');
+document.querySelector('#language').onclick=()=>language(document.documentElement.lang==='en');
+</script>
+</body></html>

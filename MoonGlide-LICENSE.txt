@@ -1,0 +1,131 @@
+MoonGlide Personal and Noncommercial License 1.0
+MoonGlide 个人与非商业使用许可协议 1.0
+
+Copyright (c) 2026 alextang526
+
+ENGLISH
+
+1. Scope
+
+This license covers the MoonGlide code, documentation, artwork and binaries
+provided with these terms, to the extent owned by alextang526 (the “Licensor”).
+It applies to original and modified copies. Third-party materials keep their
+own terms. In particular, the MonitorControl portions remain under the MIT
+license in MonitorControl-LICENSE.txt. Apple system symbols and the legacy
+menu bar PNG in earlier revisions are excluded.
+
+2. Uses allowed without payment
+
+Subject to these terms, the Licensor grants you a non-exclusive, worldwide,
+royalty-free license to do the following.
+
+- As an individual, install and run MoonGlide for your own use, including
+  ordinary office work, even if you are paid for that work or use a computer
+  provided by your employer. You may use the app as a personal tool while
+  working. This does not authorize deployment by your employer.
+- Read, copy, compile, test and modify MoonGlide for personal use, study,
+  research or other noncommercial purposes.
+- Share the original or a modified version, in source or binary form, free
+  of charge for noncommercial purposes, subject to section 3.
+
+3. Sharing and attribution
+
+Keep this entire license, the copyright notice and all applicable third-party
+notices with every copy you share. Clearly identify modified versions and
+describe your changes. Do not claim that the Licensor endorses your version.
+Recipients receive the permissions above for the Licensor's materials directly
+from the Licensor. You may not grant broader rights to those materials.
+
+4. Separate written permission
+
+Except for the personal use expressly allowed in section 2, commercial use
+requires prior written permission from the Licensor. The following activities
+also require prior written permission, even if the app itself is free.
+
+- Centralized deployment by or for a business, including managed installation,
+  preinstallation or distribution to staff as part of a company rollout.
+- Selling, reselling, licensing for a fee, or charging for access, downloads
+  or distribution of the software or modified versions.
+- Integrating or bundling any covered part of MoonGlide into a commercial
+  product or service, including a paid package, subscription or client
+  deliverable.
+
+To request permission, contact @alextang526 on GitHub
+(https://github.com/alextang526). If you have access to the project issue
+tracker, you may open a licensing inquiry there. Describe the intended use
+and deployment size. An inquiry alone grants no permission. Any fees and
+additional conditions must be agreed separately in writing.
+
+5. Other rights and earlier versions
+
+The Licensor reserves all rights not expressly granted. These terms do not
+limit rights available under applicable law or change permissions already
+granted for copies obtained under a previous license.
+
+6. Warranty and liability
+
+To the extent permitted by law, the software is provided as is, without
+warranties, including warranties of merchantability, fitness for a particular
+purpose or noninfringement. To the extent permitted by law, the Licensor
+is not liable for damages arising from use of the software or inability
+to use it.
+
+The English and Simplified Chinese texts describe the same terms. If they
+conflict, the Simplified Chinese text controls.
+
+简体中文
+
+一、适用范围
+
+本协议适用于随附本协议的 MoonGlide 代码、文档、图形资源及二进制程序中
+由 alextang526（下称“许可人”）享有权利的部分，包括原版及修改版。
+第三方内容仍适用各自的许可条款。其中，来自 MonitorControl 的部分继续
+适用 MonitorControl-LICENSE.txt 中的 MIT 许可。Apple 系统符号以及早期
+版本中的菜单栏 PNG 图标不在本协议授权范围内。
+
+二、免费许可
+
+在遵守本协议的前提下，许可人授予你全球范围内、非独占、免许可费的
+下列权利。
+
+- 个人可以自行安装和运行 MoonGlide，供本人日常使用或办公。即使你从
+  工作中获得报酬，或使用单位提供的电脑，也可以把本软件作为个人工具。
+  这项授权不包括企业统一部署。
+- 可以为个人自用、学习、研究或其他非商业目的阅读、复制、编译、测试
+  和修改本软件。
+- 遵守第三条后，可以非商业目的免费分享原版或修改版的源码或二进制程序。
+
+三、分享与署名
+
+分享时，须随每份副本保留本协议全文、版权声明和适用的第三方声明。
+分享修改版时，须明确标注这是修改版并说明所做的改动。不得声称许可人
+为你的版本背书。接收者直接从许可人处获得本协议对许可人所属内容授予
+的权利。你不得就这些内容授予超出本协议范围的权利。
+
+四、须事先取得书面授权的用途
+
+除第二条明确允许的个人使用外，商业使用均须事先取得许可人的书面授权。
+以下行为即使未单独对 MoonGlide 收费，也须事先取得书面授权。
+
+- 企业自行或委托他人统一部署，包括通过设备管理系统安装、统一预装或
+  作为企业推广计划的一部分向员工分发。
+- 销售、转售、收费许可本软件或修改版，或就访问、下载、分发收取费用。
+- 将本协议涵盖的任何部分集成或捆绑到商业产品或服务中，包括付费套装、
+  订阅服务或向客户交付的产品。
+
+申请授权请联系 GitHub 用户 @alextang526（https://github.com/alextang526）。
+如有权访问项目的 Issues，也可在那里提出授权咨询。请说明用途及部署规模。
+提出申请本身不构成授权。费用及其他条件由双方另行书面约定。
+
+五、其他权利与历史版本
+
+许可人保留未明确授予的权利。本协议不限制你依法享有的权利，也不改变
+此前根据旧许可取得的副本已经获得的授权。
+
+六、免责声明与责任限制
+
+在法律允许的范围内，本软件按现状提供，不作任何担保，包括适销性、
+特定用途适用性或不侵权的担保。在法律允许的范围内，许可人不承担因
+使用或无法使用本软件而产生的损害赔偿责任。
+
+英文与简体中文文本表述相同条款。如两者不一致，以简体中文文本为准。
